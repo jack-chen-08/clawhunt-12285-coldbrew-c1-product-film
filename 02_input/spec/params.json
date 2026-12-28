@@ -1,0 +1,25 @@
+{
+  "schema": "video/v1",
+  "order": "12285",
+  "title": "晨露 C1 便携冷萃咖啡杯 · 产品介绍短片",
+  "canvas": { "w": 1080, "h": 1920 },
+  "fps": 30,
+  "duration": 15,
+  "scenes": [
+    { "id": "s1", "name": "hook", "start": 0, "end": 150 },
+    { "id": "s2", "name": "features", "start": 150, "end": 330 },
+    { "id": "s3", "name": "cta", "start": 330, "end": 450 }
+  ],
+  "palette": {
+    "bg0": "#0e1a2b", "bg1": "#1b3b5a", "accent": "#7ef0d0", "text": "#f2f7ff",
+    "muted": "#9fb3cf", "pill": "#ffd166", "card": "#255d8a"
+  },
+  "copy": {
+    "hook": "一按就冰",
+    "hookSub": "晨露 C1 · 便携冷萃咖啡杯",
+    "features": ["12 小时冰滴", "一键自清洗", "380g 随行装"],
+    "cta": "扫码带走晨露 C1",
+    "price": "¥399"
+  },
+  "export": { "out": "artifacts/chenlu_c1_15s.mp4", "codec": "libx264", "crf": 18, "pixFmt": "yuv420p" }
+}
